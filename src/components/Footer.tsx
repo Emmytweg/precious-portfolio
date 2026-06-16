@@ -7,19 +7,17 @@ export function Footer() {
         <h2 className="text-2xl font-bold text-white mb-6">Precious Okoekian</h2>
         
         <div className="flex justify-center space-x-6 mb-8">
-          <a href="#" className="text-white/60 hover:text-white transition-colors">
+          <a href="https://www.instagram.com/proassist_ng/" className="text-white/60 hover:text-white transition-colors">
             Instagram
           </a>
-          <a href="#" className="text-white/60 hover:text-white transition-colors">
+          <a href="https://www.tiktok.com/@proassistng?_r=1&_t=ZS-97FuxP5LMQS" className="text-white/60 hover:text-white transition-colors">
             TikTok
           </a>
-          <a href="#" className="text-white/60 hover:text-white transition-colors">
-            LinkedIn
-          </a>
+         
         </div>
         
         <p className="text-sm text-white/40">
-          Â© {new Date().getFullYear()} Precious Okoekian. All Rights Reserved.
+          {new Date().getFullYear()} Precious Okoekian. All Rights Reserved.
         </p>
       </div>
     </footer>

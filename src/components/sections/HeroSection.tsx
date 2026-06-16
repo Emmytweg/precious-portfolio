@@ -21,7 +21,7 @@ export function HeroSection() {
         </AnimatedSection>
         
         <AnimatedSection delay={0.2} direction="up">
-          <h1 className="text-7xl md:text-7xl lg:text-8xl font-extrabold tracking-tight text-white mb-6 drop-shadow-lg">
+          <h1 className="text-6xl md:text-7xl lg:text-8xl font-extrabold tracking-tight text-white mb-6 drop-shadow-lg">
             Precious<br />Okoekian
           </h1>
         </AnimatedSection>
